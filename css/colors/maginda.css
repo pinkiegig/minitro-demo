@@ -1,0 +1,193 @@
+/*------------------------------------------------------------------
+Background Color
+-------------------------------------------------------------------*/
+.bg-color,
+.factbox:hover,
+.option-set li a.selected,
+.slick-dots li.slick-active button,
+.accordiansec > h2.active:before,
+.post-cat a,
+.tab-sec > ul.nav > li a.current,
+.post-tabs .nav > li > a.current,
+.plus-btn,
+.color.layer:before,
+.tab-sec2 > ul > li a.current h3 > i,
+.social-btns > li a::before,
+.lawservice:hover,
+.lawservice.active,
+.fact.circle:hover,
+.slick-slide.slick-current.slick-active.slick-center .history-btn h5:before,
+.qualification:hover,
+.my-work-sec > .project-list > button:hover,
+.our-work-info > ul li:first-child > a,
+.ser-box.color:hover,
+.post-thumb1 > a > i,
+.post-detail10 > a:hover,
+.toprightc > a:hover,
+.project1info > a:hover,
+.fancyteaminfo > a:hover,
+.socialbtns a:hover,
+header.transparent.light .socialbtns a:hover,
+.blogboxinfo > a:hover,
+.foodspecies a:hover,
+.qmenubox > a:hover,
+.quickres > p a:hover,
+.blogdetails > a:hover{
+    background-color: #FF3A51 ;
+}
+
+/*------------------------------------------------------------------
+Text Color
+-------------------------------------------------------------------*/
+.text-color,
+.whychoose h3 strong,
+.tagbar > i,
+.priceicon,
+.useful_link > ul > li > a i,
+.notebtn > span,
+.fbox span,
+.fancyteamdetail span,
+.gfsliderinfo a,
+.textblock1 a,
+.productthumb a i,
+.quicktext i,
+.post-date a,
+.ser-box .services > h3 > span,
+.text-style4.style2 h1 strong,
+.teamexinfo > i,
+.countdown-soon > li span,
+.service-text span,
+.event-countdown li p,
+.logisticservice > i,
+.history-info > span,
+.slick-slide.slick-current.slick-active.slick-center .history-btn span,
+.slick-slide.slick-current.slick-active.slick-center .history-btn h5,
+.blog-metas-compact > li > h6 a,
+.servicestext.host i,
+.yogacourseinfos > ul > li i,
+.desinfos > span i,
+.our-work-box > span,
+.post-thumb1 > a > i:hover,
+.quick-metas > ul > li > a > i,
+.blog-metas > li > h6,
+.author-blog-info > span,
+.avatar-title > span,
+blockquote > span > a,
+.error-detail > h3,
+.slideapp a,
+.log-slide h2 strong span,
+.footerlight .post_widget_info > h3:hover,
+.timetable td i a:hover,
+.servicestext:hover i,
+.blogboxinfo h3:hover{
+    color: #FF3A51;
+}
+
+/*------------------------------------------------------------------
+Border Color
+-------------------------------------------------------------------*/
+.border-color,
+.whyfact > li::before,
+.factbox:hover,
+.slick-dots li.slick-active,
+.accordiansec > h2.active:before,
+.mini-title > h3,
+.tab-sec2 > ul > li a.current h3 > i,
+.conferenceschedule > span,
+.fact.circle:hover,
+.qualification:hover,
+.slideapp a,
+.ser-box:hover{
+    border-color: #FF3A51 ;
+}
+
+
+/*------------------------------------------------------------------
+Gradient Color
+-------------------------------------------------------------------*/
+.gr1,
+.serviceboxthumb,
+.price-table.active .price-button a,
+.slick-prev:hover, 
+.slick-next:hover,
+.subscribe-us > form > input[type="submit"],
+.about_widget > a,
+.subscribe_widget > form > button,
+.step.active,
+input[type="checkbox"] + label::after,
+.notebtn > a,
+.fact:hover i,
+.factwide.active,
+.classesinfo > a,
+.scroll-top,
+.arrowdown button.slick-prev,
+.trending-this,
+.ser-box:hover .services > a,
+.texty a,
+.fproject-box > a,
+.view-location,
+.hide-location,
+.contact-form button,
+.subscribe-usm > form > input[type="submit"],
+.countquick p,
+.sonschecarousel .slick-prev, .sonschecarousel .slick-next,
+.trial-form-sec form input[type="submit"] ,
+.bookingform button,
+.hotelthumb a,
+.wide-portfolio-info > span,
+.videoblock.withcountdown > a,
+.charitycausesec::before,
+.progressbarcause,
+.logisticservice.active:before,
+.tracking form > button,
+.logicthumb span,
+.blog-thumb-date > .date,
+header .headerbtns a.tryapp,
+.ourrefferel a,
+.slidetitlesec a,
+.domainform form button,
+.prices-table.active .prices-head,
+.extrabox,
+.whychoose > a,
+.boxesproject,
+.yogatitlesec a,
+.yogagallery,
+.gardtextbock.flip .flip,
+.destitle span,
+.boxesproject.left .boxesprojectinfo > a,
+.pbinfos > ul li:last-child a,
+.view-icon > a,
+.portfoliomintinfo > ul li:last-child a,
+.our-work-thumb > ul li:first-child > a,
+.post-cat-type,
+.blog-info5 .quick-post-share > span,
+.post-author-share-post > .quick-post-share > span,
+.blog-btns7 > .quick-post-share > span,
+.navigation-post.active,
+.comment-form form input[type="submit"],
+.full-map-btn,
+.quick-office-contact > i,
+.error-detail > ul > li.go-back-btn a,
+#toggle-widget h2.active,
+.docslidesec h3,
+.constructionslide > a,
+.laws-slide > a,
+.hotelslide ul li:first-child a,
+.log-slide a,
+nav > ul > li.menu-item-has-children > ul li a .badge,
+.toplinks.square.colored a span{
+background: rgb(255,58,81);
+background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMTAwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmYzYTUxIiBzdG9wLW9wYWNpdHk9IjEiLz4KICAgIDxzdG9wIG9mZnNldD0iMzUlIiBzdG9wLWNvbG9yPSIjZmYzYTUxIiBzdG9wLW9wYWNpdHk9IjEiLz4KICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2ZmM2E1MSIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBmaWxsPSJ1cmwoI2dyYWQtdWNnZy1nZW5lcmF0ZWQpIiAvPgo8L3N2Zz4=);
+background: -moz-linear-gradient(45deg,  rgba(255,58,81,1) 0%, rgba(255,58,81,1) 35%, rgba(255,58,81,1) 100%);
+background: -webkit-gradient(linear, left bottom, right top, color-stop(0%,rgba(255,58,81,1)), color-stop(35%,rgba(255,58,81,1)), color-stop(100%,rgba(255,58,81,1)));
+background: -webkit-linear-gradient(45deg,  rgba(255,58,81,1) 0%,rgba(255,58,81,1) 35%,rgba(255,58,81,1) 100%);
+background: -o-linear-gradient(45deg,  rgba(255,58,81,1) 0%,rgba(255,58,81,1) 35%,rgba(255,58,81,1) 100%);
+background: -ms-linear-gradient(45deg,  rgba(255,58,81,1) 0%,rgba(255,58,81,1) 35%,rgba(255,58,81,1) 100%);
+background: linear-gradient(45deg,  rgba(255,58,81,1) 0%,rgba(255,58,81,1) 35%,rgba(255,58,81,1) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ff3a51', endColorstr='#ff3a51',GradientType=1 );
+
+
+
+
+
+}
